@@ -1,0 +1,19 @@
+packages:
+  "framer-motion": "For page transitions and smooth UI micro-interactions"
+  "date-fns": "For formatting blog and admin dates"
+  "recharts": "For admin dashboard visual stats"
+
+images:
+  - path: "artifacts/company-website/public/images/hero-bg.png"
+    description: "Abstract modern dark technology background with glowing blue and indigo geometric grid lines, deep space feel, high contrast, elegant"
+    aspect_ratio: "16:9"
+  - path: "artifacts/company-website/public/images/ai-agent.png"
+    description: "Abstract 3D rendering of an artificial intelligence brain or glowing neural network core, cyan and indigo light, dark background"
+    aspect_ratio: "1:1"
+  - path: "artifacts/company-website/public/images/about-team.png"
+    description: "Cinematic shot of a modern dark software development office with blurry silhouetted figures collaborating in front of glowing monitors, cyberpunk aesthetic"
+    aspect_ratio: "16:9"
+
+notes:
+  - Using generated hooks from @workspace/api-client-react
+  - Admin dashboard protected by simple localStorage check
