@@ -35,7 +35,7 @@ export default function BlogListingPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <h1 className="text-4xl md:text-6xl font-bold font-display mb-6">Engineering Insights</h1>
           <p className="text-xl text-muted-foreground max-w-2xl">
-            Thoughts, tutorials, and perspectives from the TechForge engineering team.
+            Thoughts, tutorials, and perspectives from the Solution72 engineering team.
           </p>
         </div>
       </section>
@@ -61,7 +61,7 @@ export default function BlogListingPage() {
                       </div>
                     ) : (
                       <div className="aspect-[16/9] w-full bg-secondary flex items-center justify-center border-b border-border/50">
-                        <span className="font-display font-bold text-2xl text-muted-foreground/30">TechForge</span>
+                        <span className="font-display font-bold text-2xl text-muted-foreground/30">Solution72</span>
                       </div>
                     )}
                     <CardContent className="p-6 flex flex-col flex-1">

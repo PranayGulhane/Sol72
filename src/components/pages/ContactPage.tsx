@@ -77,7 +77,7 @@ export default function ContactPage() {
                   <div className="bg-primary/10 p-3 rounded-lg"><Mail className="w-5 h-5 text-primary" /></div>
                   <div>
                     <div className="text-sm font-medium text-muted-foreground">Email us at</div>
-                    <a href="mailto:hello@techforge.com" className="text-foreground hover:text-primary transition-colors">hello@techforge.com</a>
+                    <a href="mailto:hello@solution72.com" className="text-foreground hover:text-primary transition-colors">hello@solution72.com</a>
                   </div>
                 </div>
                 <div className="flex items-start gap-4">

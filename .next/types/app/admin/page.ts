@@ -1,4 +1,4 @@
-// File: /home/runner/workspace/artifacts/company-website/app/admin/page.tsx
+// File: D:\Pranay\projects\Sol72\Sol72\app\admin\page.tsx
 import * as entry from '../../../../app/admin/page.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 

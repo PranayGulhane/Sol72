@@ -12,7 +12,7 @@ export function Footer() {
               <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-primary to-accent flex items-center justify-center">
                 <Code2 className="w-5 h-5 text-white" />
               </div>
-              <span className="font-display font-bold text-xl">TechForge</span>
+              <span className="font-display font-bold text-xl">Solution72</span>
             </Link>
             <p className="text-sm text-muted-foreground mb-6">
               Building tomorrow's software today. We craft intelligent web applications and AI solutions for forward-thinking companies.
@@ -50,7 +50,7 @@ export function Footer() {
             <ul className="space-y-3 text-sm text-muted-foreground">
               <li className="flex items-center gap-2">
                 <Mail className="w-4 h-4 text-primary" />
-                <a href="mailto:hello@techforge.com" className="hover:text-primary transition-colors">hello@techforge.com</a>
+                <a href="mailto:hello@solution72.com" className="hover:text-primary transition-colors">hello@solution72.com</a>
               </li>
               <li>123 Innovation Drive<br />Tech District, SF 94105</li>
             </ul>
@@ -58,7 +58,7 @@ export function Footer() {
 
         </div>
         <div className="border-t border-border mt-12 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-muted-foreground">
-          <p>© {new Date().getFullYear()} TechForge Inc. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Solution72. All rights reserved.</p>
           <div className="flex gap-4">
             <Link href="#" className="hover:text-foreground transition-colors">Privacy Policy</Link>
             <Link href="#" className="hover:text-foreground transition-colors">Terms of Service</Link>

@@ -59,7 +59,7 @@ export default function AdminDashboardPage() {
           <div className="w-16 h-16 bg-secondary rounded-full flex items-center justify-center mx-auto mb-4">
             <LayoutDashboard className="w-8 h-8 text-muted-foreground" />
           </div>
-          <h3 className="text-xl font-medium mb-2">Welcome to TechForge Admin</h3>
+          <h3 className="text-xl font-medium mb-2">Welcome to Solution72 Admin</h3>
           <p className="text-muted-foreground max-w-md mx-auto">
             Use the sidebar to manage your incoming leads, quotes, and content. The site is live and capturing data.
           </p>

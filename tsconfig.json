@@ -1,5 +1,4 @@
 {
-  "extends": "../../tsconfig.base.json",
   "include": [
     "app/**/*",
     "next.config.ts",
@@ -39,6 +38,11 @@
     "allowJs": true,
     "strict": false,
     "incremental": true,
-    "esModuleInterop": true
+    "esModuleInterop": true,
+    "target": "ES2017",
+    "skipLibCheck": true,
+    "module": "esnext",
+    "isolatedModules": true,
+    "strictNullChecks": true
   }
 }

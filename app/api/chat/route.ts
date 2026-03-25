@@ -4,7 +4,7 @@ import { db, leadsTable } from "@workspace/db";
 
 const groq = new Groq({ apiKey: process.env.GROQ_API_KEY });
 
-const SYSTEM_PROMPT = `You are a helpful virtual sales assistant for TechForge, a software development and AI services company. Your goal is to help visitors learn about our services and capture their project requirements.
+const SYSTEM_PROMPT = `You are a helpful virtual sales assistant for Solution72, a software development and AI services company. Your goal is to help visitors learn about our services and capture their project requirements.
 
 Our services include:
 - Website Development (corporate sites, landing pages, marketing websites)

@@ -93,7 +93,7 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col lg:flex-row items-center gap-16">
             <div className="flex-1">
-              <h2 className="text-3xl md:text-4xl font-bold mb-6">Why Partner With TechForge?</h2>
+              <h2 className="text-3xl md:text-4xl font-bold mb-6">Why Partner With Solution72?</h2>
               <p className="text-muted-foreground mb-8 text-lg">
                 We don't just write code; we solve business problems. Our engineering team acts as an extension of your company, ensuring quality and transparency at every step.
               </p>

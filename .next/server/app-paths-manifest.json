@@ -1,6 +1,11 @@
 {
+  "/api/leads/route": "app/api/leads/route.js",
+  "/api/blog/admin/route": "app/api/blog/admin/route.js",
+  "/api/quotes/route": "app/api/quotes/route.js",
   "/page": "app/page.js",
-  "/blog/page": "app/blog/page.js",
   "/admin/page": "app/admin/page.js",
-  "/contact/page": "app/contact/page.js"
+  "/admin/contacts/page": "app/admin/contacts/page.js",
+  "/admin/quotes/page": "app/admin/quotes/page.js",
+  "/admin/leads/page": "app/admin/leads/page.js",
+  "/admin/blog/page": "app/admin/blog/page.js"
 }

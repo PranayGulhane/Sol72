@@ -3,7 +3,7 @@
 
 type AppRoutes = "/" | "/about" | "/admin" | "/admin/blog" | "/admin/contacts" | "/admin/leads" | "/admin/quotes" | "/blog" | "/blog/[id]" | "/contact" | "/services"
 type AppRouteHandlerRoutes = "/api/admin/stats" | "/api/blog" | "/api/blog/[id]" | "/api/blog/admin" | "/api/chat" | "/api/contacts" | "/api/leads" | "/api/quotes"
-type PageRoutes = "/About" | "/BlogDetail" | "/BlogListing" | "/Contact" | "/Home" | "/Services" | "/admin/AdminLayout" | "/admin/AdminLogin" | "/admin/BlogAdmin" | "/admin/Contacts" | "/admin/Dashboard" | "/admin/Leads" | "/admin/Quotes" | "/not-found"
+type PageRoutes = never
 type LayoutRoutes = "/"
 type RedirectRoutes = never
 type RewriteRoutes = never
@@ -13,19 +13,11 @@ type Routes = AppRoutes | PageRoutes | LayoutRoutes | RedirectRoutes | RewriteRo
 interface ParamMap {
   "/": {}
   "/about": {}
-  "/About": {}
   "/admin": {}
-  "/admin/AdminLayout": {}
-  "/admin/AdminLogin": {}
   "/admin/blog": {}
-  "/admin/BlogAdmin": {}
   "/admin/contacts": {}
-  "/admin/Contacts": {}
-  "/admin/Dashboard": {}
   "/admin/leads": {}
-  "/admin/Leads": {}
   "/admin/quotes": {}
-  "/admin/Quotes": {}
   "/api/admin/stats": {}
   "/api/blog": {}
   "/api/blog/[id]": { "id": string; }
@@ -36,14 +28,8 @@ interface ParamMap {
   "/api/quotes": {}
   "/blog": {}
   "/blog/[id]": { "id": string; }
-  "/BlogDetail": {}
-  "/BlogListing": {}
   "/contact": {}
-  "/Contact": {}
-  "/Home": {}
-  "/not-found": {}
   "/services": {}
-  "/Services": {}
 }
 
 

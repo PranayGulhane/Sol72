@@ -14,7 +14,7 @@ export default function AboutPage() {
                 Engineering <span className="text-gradient">Excellence</span>
               </h1>
               <p className="text-xl text-muted-foreground mb-8 leading-relaxed">
-                TechForge was founded on a simple principle: businesses need software that actually works, built by engineers who understand business. We bridge the gap between technical complexity and business outcomes.
+                Solution72 was founded on a simple principle: businesses need software that actually works, built by engineers who understand business. We bridge the gap between technical complexity and business outcomes.
               </p>
               <div className="grid grid-cols-2 gap-6">
                 <div className="bg-card p-4 rounded-xl border border-border/50">

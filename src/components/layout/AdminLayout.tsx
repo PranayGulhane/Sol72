@@ -80,7 +80,7 @@ export function AdminLayout({ children }: { children: ReactNode }) {
         <div className="p-6">
           <Link href="/" className="flex items-center gap-2 text-foreground">
             <Code2 className="w-6 h-6 text-primary" />
-            <span className="font-display font-bold text-lg">TechForge Admin</span>
+            <span className="font-display font-bold text-lg">Solution72 Admin</span>
           </Link>
         </div>
         <nav className="flex-1 px-4 space-y-2 mt-4">

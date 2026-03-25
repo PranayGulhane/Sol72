@@ -11,7 +11,7 @@ type Message = { role: "user" | "assistant"; content: string };
 export function ChatbotWidget() {
   const [isOpen, setIsOpen] = useState(false);
   const [messages, setMessages] = useState<Message[]>([
-    { role: "assistant", content: "Hi there! I'm the TechForge AI assistant. How can I help you today? Are you looking for web development, AI services, or something else?" }
+    { role: "assistant", content: "Hi there! I'm the Solution72 AI assistant. How can I help you today? Are you looking for web development, AI services, or something else?" }
   ]);
   const [input, setInput] = useState("");
   const [isPending, setIsPending] = useState(false);
@@ -73,7 +73,7 @@ export function ChatbotWidget() {
                     <Bot className="w-5 h-5 text-white" />
                   </div>
                   <div>
-                    <h3 className="font-semibold text-sm">TechForge AI</h3>
+                    <h3 className="font-semibold text-sm">Solution72 AI</h3>
                     <p className="text-xs text-blue-100 opacity-80">Powered by Groq Llama 3.3</p>
                   </div>
                 </div>
